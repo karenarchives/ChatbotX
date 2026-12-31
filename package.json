@@ -110,7 +110,7 @@
     "@capacitor/ios": "^7.0.0",
     "@capacitor/keyboard": "^7.0.0",
     "@capacitor/share": "^7.0.0",
-    "@capacitor/splash-screen": "^7.0.0",
+    "@capacitor/splash-screen": "^7.0.5",
     "@capacitor/toast": "^7.0.0",
     "@cfworker/json-schema": "4.1.1",
     "@chatbox/core": "workspace:*",
